@@ -1,0 +1,7 @@
+book: 1
+num: 7
+name: ロングロングアゴー
+composer: ベイリー
+name-en: Long Long Ago
+composer-en: T. H. Bayly
+sheetmusic: \relative c' {\key a \major \time 4/4 \tempo Moderato a'4\mf a8 b cis4 cis8 d e4 fis8 e cis2}

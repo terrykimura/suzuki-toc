@@ -1,0 +1,7 @@
+book: 1
+num: 3
+name: こぎつね
+composer: 外国民謡
+name-en: Song of the Wind
+composer-en: Folk Song
+sheetmusic: \relative c' {\key a \major \time 2/4 a'8\staccato\mf b\staccato cis\staccato d\staccato e\staccato e\staccato e\staccato e\staccato fis\staccato d\staccato a'\staccato fis\staccato e4\tenuto r4}

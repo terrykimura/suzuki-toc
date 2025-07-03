@@ -1,0 +1,7 @@
+book: 1
+num: 5
+name: クリスマスのうた
+composer: 外国民謡
+name-en: O Come, Little Children
+composer-en: Folk Song
+sheetmusic: \relative c' {\key a \major \time 2/4 \tempo Andante \partial 8 e'8\mf e4 cis8 e e4 cis8 e d4 b8 b cis4 r8}
