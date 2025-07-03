@@ -1,0 +1,7 @@
+book: 1
+num: 12
+name: エチュード
+composer: 鈴木鎮一
+name-en: Etude
+composer-en: Shinichi Suzuki
+sheetmusic: \key g \major \time 4/4 b'8\mf\staccato d'\staccato g'\staccato a'\staccato b'\staccato d'\staccato g'\staccato a'\staccato b'\staccato d''\staccato c''\staccato b'\staccato a'\staccato d'\staccato a'\staccato b'\staccato

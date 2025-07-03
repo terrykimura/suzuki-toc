@@ -1,0 +1,7 @@
+book: 1
+num: 13
+name: メヌエット 第1番
+composer: バッハ
+name-en: Minuet No. 1
+composer-en: J. S. Bach
+sheetmusic: \relative c' {\key g \major \time 3/4 d'4\mf\staccato\tenuto d\staccato( d\staccato) b a8 b g4 a\staccato\tenuto d\staccato( c\staccato) b2}
