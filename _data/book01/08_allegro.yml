@@ -1,0 +1,7 @@
+book: 1
+num: 8
+name: アレグロ
+composer: 鈴木鎮一
+name-en: Allegro
+composer-en: Shinichi Suzuki
+sheetmusic: \relative c' {\key a \major \time 4/4 a''4\f a e e fis8 gis a fis e4 e}
