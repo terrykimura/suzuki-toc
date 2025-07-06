@@ -5,4 +5,3 @@ title: "" # the name of your site, e.g. ACME Corp.
 # https://github.com/leahvelleman/jekyll-lilypond/
 plugins:
   - jekyll-lilypond
-
