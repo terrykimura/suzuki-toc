@@ -1,0 +1,7 @@
+book: 2
+num: 3
+name: 狩人の合唱
+composer: ウェーバー
+name-en: Hunters' Chorus
+composer-en: C. M. v. Weber
+sheetmusic: \key g \major \tempo Allegro \time 2/4 \partial 8 d'8\f g'4 g'16( a' b' c'') d''4 b'8\staccato b'\staccato

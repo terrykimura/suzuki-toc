@@ -1,0 +1,7 @@
+book: 2
+num: 5
+name: ワルツ
+composer: ブラームス
+name-en: Waltz
+composer-en: J. Brahms
+sheetmusic: \key g \major \tempo Moderato \time 3/4 b'4.\p( g'8) g'8( b') b'4.( g'8) g'8( b')

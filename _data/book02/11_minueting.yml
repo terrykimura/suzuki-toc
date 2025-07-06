@@ -1,0 +1,7 @@
+book: 2
+num: 11
+name: メヌエット ト短調
+composer: ベートーベン
+name-en: Minuet in G
+composer-en: L. van Beethoven
+sheetmusic: \key g \major \tempo Allegretto \time 3/4 \partial 4 b'8.\p( c''16) d''8.\accent( cis''16 d''8.\accent cis''16 d''8.\accent cis''16) d''2

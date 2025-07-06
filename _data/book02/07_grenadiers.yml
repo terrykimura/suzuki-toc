@@ -1,0 +1,7 @@
+book: 2
+num: 7
+name: 二人のてき弾兵
+composer: シューマン
+name-en: The Two Grenadiers
+composer-en: R. Schumann
+sheetmusic: \key d \minor \tempo Moderato \time 4/4 \partial 4 a'4\mf d'' d''8.( e''16) f''4 e'' d''2 r4

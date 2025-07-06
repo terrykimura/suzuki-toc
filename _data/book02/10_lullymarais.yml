@@ -1,0 +1,9 @@
+book: 2
+num: 10
+name: ガヴォット
+composer-not: リュリ
+composer: マレー
+name-en: Gavotte
+composer-en-not: J. B. Lully
+composer-en: M. Marais
+sheetmusic: \key a \minor \tempo Allegretto \time 2/2 \partial 2 a'4\mf\staccato e''\staccato e''4 d''8 c'' d''4\staccato( e''\staccato) c'' b'8 a'
