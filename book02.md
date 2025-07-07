@@ -4,4 +4,4 @@ booksdir: book02
 book: 2巻
 ---
 
-{% comment %}Content on this page generated via include file {% endcomment %}
+{% comment %}Content on this page generated via layout file {% endcomment %}
