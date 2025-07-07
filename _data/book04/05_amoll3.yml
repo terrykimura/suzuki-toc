@@ -1,0 +1,8 @@
+book: 4
+num: 5
+piecename: 協奏曲 イ短調 作品3-6 第1楽章
+aka: アーモール3楽章
+composer: ヴィヴァルディ／ナッシュ編
+piecename-en: Concerto in A Minor Op. 3-6, 1st Mvt.
+composer-en: A. Vivaldi / arr. T. Nachéz
+sheetmusic: \key a \minor \tempo Presto \time 2/4 r8 e'' a'' b'' c'''\staccato [r b''\staccato] r a''4 r8 a'' g''\staccato f''\staccato e''\staccato d''\staccato c''\staccato b'\staccato a'\staccato b'\staccato c''\staccato[ r d''\staccato] r e''4 r

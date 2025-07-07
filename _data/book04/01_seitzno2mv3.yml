@@ -1,0 +1,8 @@
+book: 4
+num: 1
+piecename: 協奏曲 第2番 ト長調 作品13 第3楽章
+aka: ザイツ2の3
+composer: ザイツ
+piecename-en: Concerto No. 2 in G Major Op. 13, 3rd Mvt.
+composer-en: F. Seitz
+sheetmusic: \key g \major \tempo "Allegretto moderato" \time 6/8 \partial 8 d''8( g''\staccato) r b'\staccato d''4\tenuto d''8( c''\staccato) r \acciaccatura c'' e''\staccato a'4( g'8) fis'( a') c''\staccato e''( d'' c'') b'4.~ 4

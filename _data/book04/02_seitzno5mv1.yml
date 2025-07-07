@@ -1,0 +1,8 @@
+book: 4
+num: 2
+piecename: 協奏曲 第5番 ニ長調 作品22 第1楽章
+aka: ザイツ5の1
+composer: ザイツ
+piecename-en: Concerto No. 5 in D Major Op. 22, 1st Mvt.
+composer-en: F. Seitz
+sheetmusic: \key d \major \tempo "Allegro moderato" \time 2/2 d''2\accent a'\accent fis''4.( e''8) d''4\tenuto a' d''( e'') fis''( a''8 g'') fis''2( e''4) r
