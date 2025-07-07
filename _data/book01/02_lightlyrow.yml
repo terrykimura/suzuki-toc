@@ -4,4 +4,4 @@ piecename: ちょうちょう
 composer: 外国民謡
 piecename-en: Lightly Row
 composer-en: Folk Song
-sheetmusic: \relative c' {\key a \major \tempo Moderato \time 2/2 e'4\mf cis cis2 d4 b b2 a4 b cis d e e e2}
+sheetmusic: \relative c' {\key a \major \tempo Moderato \time 2/2 e'4 cis cis2 d4 b b2 a4 b cis d e e e2}

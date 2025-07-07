@@ -4,4 +4,4 @@ piecename: むきゅうどう
 composer: 鈴木鎮一
 piecename-en: Perpetual Motion
 composer-en: Shinichi Suzuki
-sheetmusic: \relative c' {\key a \major \time 4/4 \tempo Allegro a'8\mf\staccato b\staccato cis\staccato cis\staccato b\staccato cis\staccato d\staccato d\staccato cis\staccato d\staccato e\staccato cis\staccato d\staccato b\staccato e\staccato e\staccato}
+sheetmusic: \relative c' {\key a \major \time 4/4 \tempo Allegro a'8\staccato b\staccato cis\staccato cis\staccato b\staccato cis\staccato d\staccato d\staccato cis\staccato d\staccato e\staccato cis\staccato d\staccato b\staccato e\staccato e\staccato}

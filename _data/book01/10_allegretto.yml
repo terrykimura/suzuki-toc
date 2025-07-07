@@ -4,4 +4,4 @@ piecename: アレグレット
 composer: 鈴木鎮一
 piecename-en: Allegretto
 composer-en: Shinichi Suzuki
-sheetmusic: \relative c' {\key d \major \time 2/2 \partial 4 d8\mf\staccato e\staccato fis4\staccato\accent fis8\staccato a\staccato g4\staccato\accent g8\staccato b\staccato a4\staccato\accent a8\staccato g\staccato fis4\staccato\accent}
+sheetmusic: \relative c' {\key d \major \time 2/2 \partial 4 d8\staccato e\staccato fis4\staccato\accent fis8\staccato a\staccato g4\staccato\accent g8\staccato b\staccato a4\staccato\accent a8\staccato g\staccato fis4\staccato\accent}

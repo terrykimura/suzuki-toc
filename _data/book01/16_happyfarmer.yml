@@ -4,4 +4,4 @@ piecename: 楽しき農夫
 composer: シューマン
 piecename-en: The Happy Farmer
 composer-en: R. Schumann
-sheetmusic: \key g \major \time 4/4 \partial 8 d'8\f g'4.( b'8\staccato) d''4.( g'8\staccato) c'' e'' g'' e'' d''4.
+sheetmusic: \key g \major \time 4/4 \partial 8 d'8 g'4.( b'8\staccato) d''4.( g'8\staccato) c'' e'' g'' e'' d''4.

@@ -4,4 +4,4 @@ piecename: エチュード
 composer: 鈴木鎮一
 piecename-en: Etude
 composer-en: Shinichi Suzuki
-sheetmusic: \key g \major \time 4/4 b'8\mf\staccato d'\staccato g'\staccato a'\staccato b'\staccato d'\staccato g'\staccato a'\staccato b'\staccato d''\staccato c''\staccato b'\staccato a'\staccato d'\staccato a'\staccato b'\staccato
+sheetmusic: \key g \major \time 4/4 b'8\staccato d'\staccato g'\staccato a'\staccato b'\staccato d'\staccato g'\staccato a'\staccato b'\staccato d''\staccato c''\staccato b'\staccato a'\staccato d'\staccato a'\staccato b'\staccato

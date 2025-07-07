@@ -4,4 +4,4 @@ piecename: アレグロ
 composer: 鈴木鎮一
 piecename-en: Allegro
 composer-en: Shinichi Suzuki
-sheetmusic: \relative c' {\key a \major \time 4/4 a''4\f\staccato a\staccato e\staccato e\staccato fis8 gis a fis e4\staccato e\staccato}
+sheetmusic: \relative c' {\key a \major \time 4/4 a''4\staccato a\staccato e\staccato e\staccato fis8 gis a fis e4\staccato e\staccato}

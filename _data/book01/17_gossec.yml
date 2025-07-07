@@ -4,4 +4,4 @@ piecename: ガヴォット
 composer: ゴセック
 piecename-en: Gavotte
 composer-en: F. J. Gossec
-sheetmusic: \key g \major \time 2/2 \tempo Alegretto d''8\mf\staccato e''\staccato d''\staccato b'\staccato c''\staccato d''\staccato c''\staccato a'\staccato g'4\staccato \acciaccatura fis'' g''\staccato g'\staccato r
+sheetmusic: \key g \major \time 2/2 \tempo Alegretto d''8\staccato e''\staccato d''\staccato b'\staccato c''\staccato d''\staccato c''\staccato a'\staccato g'4\staccato \acciaccatura fis'' g''\staccato g'\staccato r

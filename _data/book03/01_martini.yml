@@ -4,4 +4,4 @@ piecename: ガヴォット
 composer: マルティーニ
 piecename-en: Gavotte
 composer-en: P. Martini
-sheetmusic: \key g \major \tempo "Allegro moderato" \time 2/2 \partial 2 b'\mf\staccato( c''\staccato) d''( g'') b'8( a') b'\staccato c''\staccato d''2 g''4\accent fis''8 e'' d''4\accent c'' b' b'4\accent a'8 g' fis'4( d')
+sheetmusic: \key g \major \tempo "Allegro moderato" \time 2/2 \partial 2 b'\staccato( c''\staccato) d''( g'') b'8( a') b'\staccato c''\staccato d''2 g''4\accent fis''8 e'' d''4\accent c'' b' b'4\accent a'8 g' fis'4( d')

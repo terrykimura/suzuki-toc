@@ -6,4 +6,4 @@ composer: ペツォルト
 piecename-en: Gavotte
 composer-en-not: J. S. Bach
 composer-en: C. Petzold
-sheetmusic: \key g \major \tempo Allegretto \time 3/4 d''4\mf g'8( a') b' c'' d''4 g'\staccato( g'\staccato)
+sheetmusic: \key g \major \tempo Allegretto \time 3/4 d''4 g'8( a') b' c'' d''4 g'\staccato( g'\staccato)
