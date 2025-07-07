@@ -11,8 +11,8 @@
     {% for piece_hash in site.data[page.booksdir] %}
     {% assign piece = piece_hash[1] %}
     <p>
-        {{ piece.book }}-{{ piece.num }} <strong>{{ piece.piecename }}</strong> <strike>{{ piece.composer-not }}</strike> {{ piece.composer }}<br>
-        <strong>{{ piece.piecename-en }}</strong> <strike>{{ piece.composer-en-not }}</strike> {{ piece.composer-en }}<br>
+        {{ piece.book }}-{{ piece.num }} <strong>{{ piece.piecename }}{% if piece.aka %}（通称「{{ piece.aka }}」）{% endif %}</strong> {% if piece.composer-not %}<strike>{{ piece.composer-not }}</strike> {% endif %}{{ piece.composer }}<br>
+        <strong>{{ piece.piecename-en }}</strong> {% if piece.composer-en-not %}<strike>{{ piece.composer-en-not }}</strike> {% endif %}{{ piece.composer-en }}<br>
 
         {% lilypond alt: "{{ piece.name }}" %}
             {{ piece.sheetmusic }}
