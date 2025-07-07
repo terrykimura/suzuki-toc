@@ -1,0 +1,7 @@
+book: 5
+num: 2
+piecename: ラルゴ 協奏曲 イ短調 作品3-6 第2楽章
+composer: ヴィヴァルディ／ナッシュ編
+piecename-en: Largo from Concerto in A Minor Op. 3-6 (2nd Movement)
+composer-en: A. Vivaldi / arr. T. Nachéz
+sheetmusic: \key a \minor \tempo Largo \time 4/4 d''16( e'' f'' e'') d''( f'') e''\tenuto d''\tenuto e''8 a'\tenuto r4

@@ -1,0 +1,8 @@
+book: 5
+num: 3-1mv
+piecename: 協奏曲 ト短調 作品12-1 // 1楽章
+aka: ゲーモール
+composer: ヴィヴァルディ／ナッシュ編
+piecename-en: Concerto in G Minor Op. 12-1 // 1st Movement
+composer-en: A. Vivaldi / arr. T. Nachéz
+sheetmusic: \key g \minor \tempo Allegro \time 2/4 \partial 8 d''8 g''([ bes '') a'' fis''] g''4 d''8 es'' d''\tenuto([ c'') bes' es''] d''\tenuto([ c'') bes' es''] c''\tenuto bes'16 c'' a'8 c'' bes' a'16 g' bes'8 c'' d''4 r

@@ -1,0 +1,8 @@
+book: 5
+num: 3-3mv
+piecename: 協奏曲 ト短調 作品12-1 // 3楽章
+aka: ゲーモール
+composer: ヴィヴァルディ／ナッシュ編
+piecename-en: Concerto in G Minor Op. 12-1 // 3rd Movement
+composer-en: A. Vivaldi / arr. T. Nachéz
+sheetmusic: \key g \minor \tempo Allegro \time 3/8 g''16\accent a'' bes''8 fis'' g'' d'' es''\accent~ es''[ d''16 c'' bes' a'] bes'8 g' es''\accent~ es''[ d''16 c'' bes' a'] bes'8 g' d'' c''16 bes' a'8 g' fis' e' d'

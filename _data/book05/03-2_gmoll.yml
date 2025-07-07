@@ -1,0 +1,8 @@
+book: 5
+num: 3-2mv
+piecename: 協奏曲 ト短調 作品12-1 // 2楽章
+aka: ゲーモール
+composer: ヴィヴァルディ／ナッシュ編
+piecename-en: Concerto in G Minor Op. 12-1 // 2nd Movement
+composer-en: A. Vivaldi / arr. T. Nachéz
+sheetmusic: \key g \minor \tempo Adagio \time 3/4 g''\tenuto bes''32( a'' g''8.) a''32( g'' fis''8.) g''4( d'') g'' c''16( es'') d'' c'' fis''( es'') d'' c'' a''( c'') bes' a' bes'( a' g' fis') \appoggiatura fis'8 g'2

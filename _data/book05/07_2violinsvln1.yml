@@ -1,0 +1,8 @@
+book: 5
+num: 7
+piecename: 2つのヴァイオリンのための協奏曲 ニ短調 BWV. 1043 第1楽章 第1ヴァイオリン
+aka: ドッペル
+composer: バッハ
+piecename-en: Concerto for 2 Violins in D Minor BWV. 1043, 1st Mvt. Violin I
+composer-en: J. S. Bach
+sheetmusic: \key d \minor \tempo Vivace \time 2/2 a'16[ b' c'' d''] e''8 a'' fis'' e'' b' d'' cis'' a' g''4. fis''16[ e''] fis''8\staccato d''\staccato b' d'' f'' a' gis' e'' a' d'' c''4 b'\trill

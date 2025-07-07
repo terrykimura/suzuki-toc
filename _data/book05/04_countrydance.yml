@@ -1,0 +1,7 @@
+book: 5
+num: 4
+piecename: カントリーダンス
+composer: ウェーバー
+piecename-en: Country Dance
+composer-en: C. M. von Weber
+sheetmusic: \key d \major \tempo Allegretto \time 3/4 \partial 4. a8\staccato( e'\staccato fis'\staccato) a'4.\accent d'8\staccato( fis'\staccato a'\staccato) d''4.\accent fis'8\staccato( a'\staccato d''\staccato) fis''4.\accent a'8\staccato( d''\staccato fis''\staccato) a''2.\fermata

@@ -1,0 +1,7 @@
+book: 5
+num: 6
+piecename: ジーグ ソナタ ニ短調 より
+composer: ヴェラチーニ
+piecename-en: Gigue from Sonata D Minor
+composer-en: F. Mm Veracini
+sheetmusic: \key d \minor \tempo Allegro \time 12/8 \partial 8 a''8\staccato a''( f'') d''\staccato d''4 d''8\staccato d''4.~ d''8 c''\staccato( bes'\staccato) a'( g') f'\staccato g'( e') a'\staccato f'( d') d'\staccato d'4

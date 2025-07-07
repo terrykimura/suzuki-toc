@@ -1,0 +1,7 @@
+book: 5
+num: 1
+piecename: ガヴォット 無伴奏チェロ組曲 第6番 ニ長調より
+composer: バッハ
+piecename-en: Gavotte from Unaccompanied Cello Suite No. 6 in D Major
+composer-en: J. S. Bach
+sheetmusic: \key d \major \tempo "Allegro moderato" \time 2/2 \partial 2 <d' a' fis''>( fis''\staccato) fis'' e''8 d'' e'' fis'' g''4 d''8( cis'' b' a')
