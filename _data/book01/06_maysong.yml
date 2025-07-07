@@ -1,7 +1,7 @@
 book: 1
 num: 6
-name: かすみか雲か
+piecename: かすみか雲か
 composer: 外国民謡
-name-en: May Song
+piecename-en: May Song
 composer-en: Folk Song
 sheetmusic: \relative c' {\key a \major \time 4/4 \tempo "Allegro Moderato" a'4.\f cis8 e4 a fis a8 fis e2}

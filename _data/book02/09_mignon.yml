@@ -1,7 +1,7 @@
 book: 2
 num: 9
-name: ガヴォット「ミニヨン」より
+piecename: ガヴォット「ミニヨン」より
 composer: トマ
-name-en: Gavotte from "Mignon"
+piecename-en: Gavotte from "Mignon"
 composer-en: A. Thomas
 sheetmusic: \key g \major \tempo Allegretto \time 2/4 \partial 4 a'8\staccato\mf d''\staccato b'\staccato g'\staccato d'\staccato a' g'4

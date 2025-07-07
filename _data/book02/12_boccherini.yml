@@ -1,7 +1,7 @@
 book: 2
 num: 12
-name: メヌエット
+piecename: メヌエット
 composer: ボッケリーニ
-name-en: Minuet
+piecename-en: Minuet
 composer-en: L. Boccherini
 sheetmusic: \key a \major \tempo "Moderato e grazioso" \time 3/4 \partial 4 a''16\mp( gis'' a'' b'') a''8\staccato a'4\accent cis''\accent( e''8) e''( d'') d''4

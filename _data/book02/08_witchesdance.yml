@@ -1,7 +1,7 @@
 book: 2
 num: 8
-name: 「妖精の踊り」のテーマ
+piecename: 「妖精の踊り」のテーマ
 composer: パガニーニ
-name-en: Theme from "Witches' Dance"
+piecename-en: Theme from "Witches' Dance"
 composer-en: N. Paganini
 sheetmusic: \key d \major \tempo Andante \time 2/4 fis''8.\mf( e''16\staccato) d''8.( cis''16\staccato) d''8 r8 a'4\tenuto\accent

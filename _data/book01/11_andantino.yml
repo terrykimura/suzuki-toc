@@ -1,7 +1,7 @@
 book: 1
 num: 11
-name: 楽しい朝
+piecename: 楽しい朝
 composer: 鈴木鎮一
-name-en: Andantino
+piecename-en: Andantino
 composer-en: Shinichi Suzuki
 sheetmusic: \relative c' {\key d \major \time 2/2 fis8\mf g a4\staccato g8 fis e4\staccato fis8 e d4\staccato e2\accent\tenuto}

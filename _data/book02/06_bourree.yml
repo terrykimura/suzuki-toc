@@ -1,7 +1,7 @@
 book: 2
 num: 6
-name: ブーレ
+piecename: ブーレ
 composer: ヘンデル
-name-en: Bourrée
+piecename-en: Bourrée
 composer-en: G. F. Händel
 sheetmusic: \key g \major \time 4/4 \partial 4 d''4\p d''( b') c''8( b') a' g' e''4 g''2

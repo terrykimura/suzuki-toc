@@ -1,7 +1,7 @@
 book: 1
 num: 1
-name: キラキラ星変奏曲
+piecename: キラキラ星変奏曲
 composer: 鈴木鎮一
-name-en: Twinkle, Twinkle, Little Star
+piecename-en: Twinkle, Twinkle, Little Star
 composer-en: Shinichi Suzuki
 sheetmusic: \relative c' {\key a \major a'16 a a a a8\staccato a\staccato e'16 e e e e8\staccato e\staccato fis16 fis fis fis fis8\staccato fis\staccato e16 e e e e8\staccato e\staccato}

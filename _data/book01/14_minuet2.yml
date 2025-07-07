@@ -1,7 +1,7 @@
 book: 1
 num: 14
-name: メヌエット 第2番
+piecename: メヌエット 第2番
 composer: バッハ?
-name-en: Minuet No. 2
+piecename-en: Minuet No. 2
 composer-en: J. S. Bach?
 sheetmusic: \key g \major \time 3/4 g'8\tenuto b'\tenuto d''\tenuto g''\tenuto a'\tenuto fis''\tenuto g''4\tenuto\staccato g'\staccato( g'\staccato)

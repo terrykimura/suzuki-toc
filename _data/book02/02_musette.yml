@@ -1,7 +1,7 @@
 book: 2
 num: 2
-name: ミュゼット
+piecename: ミュゼット
 composer: バッハ
-name-en: Musette
+piecename-en: Musette
 composer-en: J. S. Bach
 sheetmusic: \key d \major \tempo "Andante pastorale" \time 2/2 \partial 2 a'4\mf b'8 g' a'4 d''8 e'' fis''4 e''8 cis'' d''4( a')

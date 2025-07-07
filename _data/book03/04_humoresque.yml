@@ -1,7 +1,7 @@
 book: 3
 num: 4
-name: ユーモレスク
+piecename: ユーモレスク
 composer: ドヴォルザーク
-name-en: Humoresque
+piecename-en: Humoresque
 composer-en: A. Dvořák
 sheetmusic: \key d \major \tempo "Poco lento e grazioso" \time 2/4 d'16\p[ r32 e'( d'16) r32 e']( fis'16)[ r32 a'( b'16) r32 a']( d''16)[ r32 cis''( e''16) r32 d'']( cis''16)[ r32 e''( d''16) r32 b']( a'16)[ r32 a'( b'16) r32 a']( d''16)[ r32 b'( a'16) r32 fis']( e'2)

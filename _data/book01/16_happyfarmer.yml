@@ -1,7 +1,7 @@
 book: 1
 num: 16
-name: 楽しき農夫
+piecename: 楽しき農夫
 composer: シューマン
-name-en: The Happy Farmer
+piecename-en: The Happy Farmer
 composer-en: R. Schumann
 sheetmusic: \key g \major \time 4/4 \partial 8 d'8\f g'4.( b'8\staccato) d''4.( g'8\staccato) c'' e'' g'' e'' d''4.

@@ -1,9 +1,9 @@
 book: 1
 num: 5
-name: クリスマスのうた
+piecename: クリスマスのうた
 composer-not: 外国民謡
 composer: シュルツ
-name-en: O Come, Little Children
+piecename-en: O Come, Little Children
 composer-en-not: Folk Song
 composer-en: J. A. P. Schulz
 sheetmusic: \relative c' {\key a \major \time 2/4 \tempo Andante \partial 8 e'8\mf e4 cis8 e e4 cis8 e d4 b8 b cis4 r8}

@@ -1,7 +1,7 @@
 book: 3
 num: 3
-name: ガヴォット ト長調
+piecename: ガヴォット ト長調
 composer: バッハ
-name-en: Gavotte in g
+piecename-en: Gavotte in g
 composer-en: J. S. Bach
 sheetmusic: \key g \minor \tempo Allegretto \time 2/2 g'8\p( a' bes' c'') d''4( c''8 bes') a'4( bes'8 c'') bes'8( a') g'4

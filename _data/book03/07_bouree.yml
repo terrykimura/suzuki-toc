@@ -1,7 +1,7 @@
 book: 3
 num: 7
-name: ブーレ
+piecename: ブーレ
 composer: バッハ
-name-en: Bourrée
+piecename-en: Bourrée
 composer-en: J. S. Bach
 sheetmusic: \key g \major \tempo Allegro \time 2/2 \partial 4 b'8\mf c'' d''4 g'8( fis') g'4 g'' <d' a' fis''>\parenthesize\trill e''8 fis'' d''4

@@ -1,9 +1,9 @@
 book: 1
 num: 15
-name: メヌエット 第3番
+piecename: メヌエット 第3番
 composer-not: バッハ?
 composer: ペツォルト
-name-en: Minuet No. 3
+piecename-en: Minuet No. 3
 composer-en-not: J. S. Bach?
 composer-en: C. Petzold
 sheetmusic: \key g \major \time 3/4 d''4\tenuto g'8( a') b' c'' d''4 g'\staccato( g'\staccato)

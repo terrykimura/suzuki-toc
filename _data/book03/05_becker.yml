@@ -1,7 +1,7 @@
 book: 3
 num: 5
-name: ガヴォット
+piecename: ガヴォット
 composer: ベッカー
-name-en: Gavotte
+piecename-en: Gavotte
 composer-en: J. Becker
 sheetmusic: \key g \minor \time 2/2 \partial 2 d''8\p\staccato( r es''\staccato) r d''( bes') g'\staccato a'\staccato bes'\staccato( r a'\staccato) r g'4( d')
