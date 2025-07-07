@@ -1,0 +1,9 @@
+book: 3
+num: 2
+name: メヌエット
+composer-not: バッハ
+composer: ペツォルト
+name-en: Gavotte
+composer-en-not: J. S. Bach
+composer-en: C. Petzold
+sheetmusic: \key g \major \tempo Allegretto \time 3/4 d''4\mf g'8( a') b' c'' d''4 g'\staccato( g'\staccato)

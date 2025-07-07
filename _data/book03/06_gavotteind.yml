@@ -1,0 +1,7 @@
+book: 3
+num: 6
+name: ガヴォット ニ長調
+composer: バッハ
+name-en: Gavotte in D
+composer-en: J. S. Bach
+sheetmusic: \key d \major \tempo Allegro \time 2/2 \partial 2 a'4\f a''8\staccato fis''\staccato \acciaccatura fis'' g''2 a'4 g''8\staccato e''\staccato \acciaccatura e'' fis''2
