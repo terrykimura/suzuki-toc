@@ -14,7 +14,7 @@
         {{ piece.book }}-{{ piece.num }} <strong>{{ piece.piecename }}{% if piece.aka %}（通称「{{ piece.aka }}」）{% endif %}</strong> {% if piece.composer-not %}<strike>{{ piece.composer-not }}</strike> {% endif %}{{ piece.composer }}<br>
         <strong>{{ piece.piecename-en }}</strong> {% if piece.composer-en-not %}<strike>{{ piece.composer-en-not }}</strike> {% endif %}{{ piece.composer-en }}<br>
 
-        {% lilypond alt: "{{ piece.name }}" %}
+        {% lilypond %}
             {{ piece.sheetmusic }}
         {% endlilypond %}
     </p>
