@@ -8,7 +8,7 @@
   </head>
   <body>
     <h2>{{ page.book }}</h2>
-    {% for piece_hash in site.data.[page.booksdir] %}
+    {% for piece_hash in site.data[page.booksdir] %}
     {% assign piece = piece_hash[1] %}
     <p>
         {{ piece.book }}-{{ piece.num }} <strong>{{ piece.piecename }}</strong> <strike>{{ piece.composer-not }}</strike> {{ piece.composer }}<br>
