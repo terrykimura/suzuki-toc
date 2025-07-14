@@ -1,0 +1,7 @@
+book: 6
+num: 2-3mv
+piecename: ソナタ 第3番（ヘ長調） // 第3楽章
+composer: コレルリ
+piecename-en: Sonata No. 3 (F Major) // 3rd Movement
+composer-en: G. F. Handel
+sheetmusic: \key b \minor \tempo Largo \time 3/2 d''4( e'') f''( g'') a''( bes'') cis''2( d''~ d''8) d''( e'' f'') g''\tenuto g''( a'' bes'') bes''\tenuto bes''( a'' g'') g''\tenuto g''( f'' e'') e''( f'' a'' f'') d''2

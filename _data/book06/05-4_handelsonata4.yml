@@ -1,0 +1,8 @@
+book: 6
+num: 5-4mv
+piecename: ソナタ 第4番（ニ長調） // 第4楽章
+composer: ヘンデル
+piecename-en: Sonata No. 4 (D Major) // 4th Movement
+composer-en: G. F. Handel
+sheetmusic: \key d \major \tempo Allegro \time 3/4 d''8.[( a'16\staccato) d''8.( fis'16\staccato) e'8.( cis''16\staccato)] d''8.[( a'16\staccato) d''8.( fis'16\staccato) e'8.( cis''16\staccato)] d''16( e'' fis''8) fis''4( g'') fis''16( g'' a''8) a''4( b'') d''16\p( e'' fis''8) fis''4( g'') fis''16( g'' a''8) a''4( b'')
+ 

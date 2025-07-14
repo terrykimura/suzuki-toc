@@ -1,0 +1,7 @@
+book: 6
+num: 2-1mv
+piecename: ソナタ 第3番（ヘ長調） // 第1楽章
+composer: コレルリ
+piecename-en: Sonata No. 3 (F Major) // 1st Movement
+composer-en: G. F. Handel
+sheetmusic: \key f \major \tempo Adagio \time 3/4 f''4 c'' a' f'2 c''4 d'' bes' g' e'2 f'4 bes'16( c'' a' c'' bes'8) e''16( f'') g''8 bes'( a') a''16( g'' f'' e'' d'' c'') b'( d'') f' b' e'( g' a' b') c''8 e'16\tenuto d'\tenuto g8\tenuto b'\tenuto

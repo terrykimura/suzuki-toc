@@ -1,0 +1,7 @@
+book: 6
+num: 5-3mv
+piecename: ソナタ 第4番（ニ長調） // 第3楽章
+composer: ヘンデル
+piecename-en: Sonata No. 4 (D Major) // 3rd Movement
+composer-en: G. F. Handel
+sheetmusic: \key d \major \tempo Larghetto \time 3/4 b'4. b''8[( ais''8. b''16)] d''4. b''8[( ais''8. b''16)] cis''4.( g''8)[ fis''8.( e''16)] d''8.( cis''16) b'4 r

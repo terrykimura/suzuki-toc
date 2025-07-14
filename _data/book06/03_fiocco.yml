@@ -1,0 +1,7 @@
+book: 6
+num: 3
+piecename: アレグロ
+composer: フィオッコ
+piecename-en: Allegro
+composer-en: G. H. Fiocco
+sheetmusic: \key g \major \tempo Allegro \time 4/4 \partial 8 d''8 g''16 d'' c'' d'' b' g' b' d'' g''( d'' c'') d'' b' g' b' d' g''8 fis''16 e'' d''8\tenuto( c''\tenuto) c''\prall b' r

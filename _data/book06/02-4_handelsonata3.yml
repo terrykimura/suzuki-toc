@@ -1,0 +1,7 @@
+book: 6
+num: 2-4mv
+piecename: ソナタ 第3番（ヘ長調） // 第4楽章
+composer: コレルリ
+piecename-en: Sonata No. 3 (F Major) // 4th Movement
+composer-en: G. F. Handel
+sheetmusic: \key f \major \tempo Allegro \time 4/4 \partial 8 c''8 \tuplet 3/2 {f''( e'' f'')} \tuplet 3/2 {f''( e'' f'')} \tuplet 3/2 {g''( f'' g'')} \tuplet 3/2 {c''8.[(c''16\staccato)]}

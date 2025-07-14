@@ -1,0 +1,7 @@
+book: 6
+num: 4
+piecename: ガヴォット
+composer: ラモー
+piecename-en: Gavotte
+composer-en: J. Ph. Rameau
+sheetmusic: \key d \major \tempo Gai \time 2/2 \partial 2 \acciaccatura <d' a'>8 fis''4.( e''16 d'') a''4( a') b'4.( cis''16 d'') fis'2 g'8( fis') g'( fis') b'( a') cis''( d'') g''4.( fis''8) \acciaccatura {e''16 fis''} e''2

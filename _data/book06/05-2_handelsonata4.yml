@@ -1,0 +1,7 @@
+book: 6
+num: 5-2mv
+piecename: ソナタ 第4番（ニ長調） // 第2楽章
+composer: ヘンデル
+piecename-en: Sonata No. 4 (D Major) // 2nd Movement
+composer-en: G. F. Handel
+sheetmusic: \key d \major \tempo Allegro \time 4/4 a''2 fis''8\staccato d''\staccato fis''\staccato d''\staccato e''\staccato a'\staccato e''\staccato a'\staccato d''( e''16 fis'' g''8 g''\staccato) g''( fis''16 e'') fis''8( g''16 a'') b''8\staccato b''\staccato b''8.\trill( a''32 b'') cis'''8\staccato a''\staccato d'''\staccato d''( g'') d''\staccato cis''\staccato g''\staccato fis''\staccato a''\staccato fis''\staccato d''\staccato r4
