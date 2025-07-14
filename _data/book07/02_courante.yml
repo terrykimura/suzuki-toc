@@ -1,0 +1,7 @@
+book: 7
+num: 2
+piecename: クーラント
+composer: コレルリ
+piecename-en: Courante
+composer-en: A. Corelli
+sheetmusic: \key f \major \tempo Vivace \time 3/4 \partial 8 c''8\staccato c''4. bes'8( a' bes') c''4\staccato f'\staccato( c''\staccato) f''\staccato g''4.\trill( f''16 g'') a''4\staccato f''\staccato

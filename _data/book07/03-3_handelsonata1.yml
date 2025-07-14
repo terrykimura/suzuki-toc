@@ -1,0 +1,7 @@
+book: 7
+num: 3-3mv
+piecename: ソナタ 第1番 イ長調 // 第3楽章
+composer: ヘンデル
+piecename-en: Sonata No. 1 A major // 3rd Movement
+composer-en: G. F. Handel
+sheetmusic: \key a \major \tempo Adagio \time 4/4 cis'4~ cis'16 fis'32\tenuto a'\tenuto cis''( d'' b'32. a'64) b'4 r cis'8. eis'32\tenuto gis'\tenuto b'( d'' cis'' eis'' gis'' b'' a''32. gis''64) a''4 r

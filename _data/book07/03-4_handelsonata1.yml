@@ -1,0 +1,7 @@
+book: 7
+num: 3-4mv
+piecename: ソナタ 第1番 イ長調 // 第4楽章
+composer: ヘンデル
+piecename-en: Sonata No. 1 A major // 4th Movement
+composer-en: G. F. Handel
+sheetmusic: \key a \major \tempo Allegro \time 12/8 e''4( a'8) gis'4( fis''8) e''4( a'8) gis'4( fis''8) e''( d'' cis'' b') cis'' a' gis'4. r8 r

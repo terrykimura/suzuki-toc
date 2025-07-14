@@ -1,0 +1,7 @@
+book: 7
+num: 4-2mv
+piecename: コンチェルト 第1番 イ短調 // 第2楽章
+composer: バッハ
+piecename-en: Concerto No. 1 a minor // 2nd Movement
+composer-en: J. S. Bach
+sheetmusic: \key c \major \tempo "Andante moderato" \time 4/4 g''4~ g''32 f''( e'' d'' c''16 b'\tenuto) c''( g''8.~) g''32 f''( e'' d'' c''16 b'\tenuto) \tuplet 3/2 {c''16( bes'' a'')} \tuplet 3/2 {c''( a'' g'')} \tuplet 3/2 {b'( g'' f'')} \tuplet 3/2 {c''( f'' e'')} \tuplet 3/2 {d''[( fis'' g'')} g'8] r4

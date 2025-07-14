@@ -1,0 +1,7 @@
+book: 7
+num: 5
+piecename: ジーグ
+composer: バッハ
+piecename-en: Gigue
+composer-en: J. S. Bach
+sheetmusic: \key d \major \tempo Vivace \time 6/8 \partial 8 a'8\tenuto d''\staccato a'\staccato b'~ b' g'\staccato a'~ a' d''\staccato a'\staccato fis'\staccato d'\staccato a'\tenuto d''16(e'' fis''8 e''\staccato) e''16( fis'' g''8 fis''\staccato) \acciaccatura d' <a' fis''>4.\trill( <a' e''>4)

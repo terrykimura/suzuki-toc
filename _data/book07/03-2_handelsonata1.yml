@@ -1,0 +1,7 @@
+book: 7
+num: 3-2mv
+piecename: ソナタ 第1番 イ長調 // 第2楽章
+composer: ヘンデル
+piecename-en: Sonata No. 1 A major // 2nd Movement
+composer-en: G. F. Handel
+sheetmusic: \key a \major \tempo Allegro \time 4/4 a''2\accent e''\accent d''4\accent cis''\accent b'8( cis''16 d'') e''8\staccato( d''\staccato) cis''\staccato a'\staccato cis''\staccato d''\staccato e''\staccato a'\staccato

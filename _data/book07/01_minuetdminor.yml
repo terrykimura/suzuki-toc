@@ -1,0 +1,7 @@
+book: 7
+num: 1
+piecename: メヌエット ニ短調
+composer: モーツァルト
+piecename-en: Minuet d minor
+composer-en: W. A. Mozart
+sheetmusic: \key d \minor \tempo Allegretto \time 3/4 \partial 4 d''8.( d''16\staccato) d''4( a') f''\staccato f''8( e'' d'' cis'' d'' f'') a''4 a''\staccato a''\staccato a''( e'')

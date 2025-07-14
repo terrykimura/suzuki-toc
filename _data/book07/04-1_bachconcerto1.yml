@@ -1,0 +1,7 @@
+book: 7
+num: 4-1mv
+piecename: コンチェルト 第1番 イ短調 // 第1楽章
+composer: バッハ
+piecename-en: Concerto No. 1 a minor // 1st Movement
+composer-en: J. S. Bach
+sheetmusic: \key a \minor \tempo "Allegro moderato" \time 2/4 \partial 8 e''8\staccato a''4 r8 e''\staccato f''4 r8 d'' e''16( d'' c'' e'') d''( c'' b' d'') c''8\staccato a'\staccato r16

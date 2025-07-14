@@ -1,0 +1,7 @@
+book: 7
+num: 4-3mv
+piecename: コンチェルト 第1番 イ短調 // 第3楽章
+composer: バッハ
+piecename-en: Concerto No. 1 a minor // 3rd Movement
+composer-en: J. S. Bach
+sheetmusic: \key a \minor \tempo "Allegro assai" \time 9/8 \partial 8 e''8 a''( g'' f'') e''( d'' c'') b'(c'' d'') c''(b' c'') a'(b' c'') e'(a' c'') b'(a' b') gis'(a' b') e'( b' d'') c''(b' c'') a'(c'' e'') a''(g'' fis'') g''4.

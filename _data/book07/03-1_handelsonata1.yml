@@ -1,0 +1,7 @@
+book: 7
+num: 3-1mv
+piecename: ソナタ 第1番 イ長調 // 第1楽章
+composer: ヘンデル
+piecename-en: Sonata No. 1 A major // 1st Movement
+composer-en: G. F. Handel
+sheetmusic: \key a \major \tempo Andante \time 4/4 cis''4.( b'16.\trill a'32) e''4.( d''16 cis'') fis''4~( fis''16. fis''32) gis''16.(a''32) gis''8.( fis''16) e''8( d''16.\trill cis''32)

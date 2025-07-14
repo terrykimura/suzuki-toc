@@ -1,0 +1,7 @@
+book: 7
+num: 6
+piecename: ジーグ
+composer: バッハ
+piecename-en: Courante
+composer-en: J. S. Bach
+sheetmusic: \key d \major \tempo Allegro \time 3/4 \partial 8 d''8 d''\staccato a'\staccato d'\staccato fis''16( g'' a'' g'' fis'' e'') fis''8\staccato a'\staccato d'\staccato
