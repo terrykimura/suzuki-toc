@@ -1,0 +1,7 @@
+book: 8
+num: 6-1mv
+piecename: コンチェルトソナタ // 第1楽章
+composer: ベラチーニ
+piecename-en: Sonata // 1st Movement
+composer-en: F. M. Veracini
+sheetmusic: \key e \minor \tempo Largo \time 4/4 \partial 8 b'8( e'') b''4 c'''16( e'') e''8\trill( \grace {dis''16 e''} dis''8) r fis''(a') b'16\tenuto c''\tenuto \acciaccatura c''8 b'8. a'16 a'32( g' fis' e') e'8 r

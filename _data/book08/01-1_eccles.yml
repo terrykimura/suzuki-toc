@@ -1,0 +1,7 @@
+book: 8
+num: 1-1mv
+piecename: ソナタ ト短調 // 第1楽章
+composer: エックレス
+piecename-en: Sonata g minor // 1st movement
+composer-en: H. Eccles
+sheetmusic: \key g \minor \tempo Grave \time 4/4 \partial 8 d''8 bes''4~( bes''16 a'') g'' fis'' g''4 r8 d'' c''8.( bes'16) a'8 bes'16( g') fis'8 d' r

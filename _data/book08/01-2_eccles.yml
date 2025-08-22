@@ -1,0 +1,7 @@
+book: 8
+num: 1-2mv
+piecename: ソナタ ト短調 // 第2楽章
+composer: エックレス
+piecename-en: Sonata g minor // 2nd movement
+composer-en: H. Eccles
+sheetmusic: \key g \minor \tempo "Allegro con spirito" \time 3/4 \partial 8 d''8 <g' d' bes' g''>\accent d''16\staccato c''\staccato bes'8\staccato g'\staccato g\staccato g''\staccato fis''\staccato d''\staccato a'\staccato fis'16\staccato e'\staccato d'8\staccato

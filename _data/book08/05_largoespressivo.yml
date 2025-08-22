@@ -1,0 +1,7 @@
+book: 8
+num: 5
+piecename: ラルゴ エスプレッシーボ
+composer: プニャーニ
+piecename-en: Largo Espressivo
+composer-en: G. Pugnani
+sheetmusic: \key d \major \time 4/4 \partial 8 d''8 a'' a''~( a''16 b'' cis''' d''') cis''' b'' b''8~ b''16 d'''( cis''' b'') \grace cis'''8( b'' a'') r16

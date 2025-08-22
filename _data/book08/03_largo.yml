@@ -1,0 +1,7 @@
+book: 8
+num: 3
+piecename: ラルゴ
+composer: バッハ
+piecename-en: Largo
+composer-en: J. S. Bach
+sheetmusic: \key f \major \tempo "Cantabile ed espressivo" \time 4/4 a'16( bes' c'') f'' g''( e'') f''( a') d'' bes' c''8 r16 bes'( a' g') f'( e' d') f' g'( a') bes'( d'') bes'\prall a' a'8 r16

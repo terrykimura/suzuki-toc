@@ -1,0 +1,7 @@
+book: 8
+num: 6-2mv
+piecename: コンチェルトソナタ // 第2楽章
+composer: ベラチーニ
+piecename-en: Sonata // 2nd Movement
+composer-en: F. M. Veracini
+sheetmusic: \key e \minor \tempo "Allegro con fuoco" \time 4/4 \partial 8 b'8 e''16( g'' b'') a'' g'' fis'' e'' dis'' e''( g'' b'') a'' g'' fis'' e'' dis'' e''( g'' b'') a'' g'' fis'' e'' dis'' e''8\staccato b'\staccato g''4~ g''8

@@ -1,0 +1,7 @@
+book: 8
+num: 1-4mv
+piecename: ソナタ ト短調 // 第4楽章
+composer: エックレス
+piecename-en: Sonata g minor // 4th movement
+composer-en: H. Eccles
+sheetmusic: \key g \minor \tempo Vivace \time 3/8 g'16( d'') d''\staccato d''\staccato d''\staccato c''\staccato bes'( c'') bes'\staccato a'\staccato g'8 d''16( g'') g''\staccato g''\staccato g''\staccato a''\staccato fis''( g'') fis''\staccato e''\staccato d''\staccato fis''\staccato

@@ -1,0 +1,7 @@
+book: 8
+num: 4
+piecename: アレグロ
+composer: バッハ
+piecename-en: Allegro
+composer-en: J. S. Bach
+sheetmusic: \key e \minor \tempo Allegro \time 4/4 e'16 g' fis' e' b' dis'' cis'' b' e'' g' fis' e' b' dis'' cis'' b' e'' g' fis' e' b' dis'' cis'' b' e'' g'' fis'' e'' b'' dis'' cis'' b'

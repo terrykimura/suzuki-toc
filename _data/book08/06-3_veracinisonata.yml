@@ -1,0 +1,7 @@
+book: 8
+num: 6-3mv
+piecename: コンチェルトソナタ // 第3楽章
+composer: ベラチーニ
+piecename-en: Sonata // 3rd Movement
+composer-en: F. M. Veracini
+sheetmusic: \key e \major \time 3/4 gis''16\accent[(a''8.) b''16\accent(gis''8.) a''16\accent(fis''8.)] gis''16\accent(e''8.) b''2\accent fis''16(gis'' a''8) \acciaccatura gis''8 fis''2\trill gis''16(fis'' e''8) e''2

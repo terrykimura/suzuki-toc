@@ -1,0 +1,7 @@
+book: 8
+num: 1-3mv
+piecename: ソナタ ト短調 // 第3楽章
+composer: エックレス
+piecename-en: Sonata g minor // 3rd movement
+composer-en: H. Eccles
+sheetmusic: \key g \minor \tempo Grave \time 3/2 r2 r d'' c''2.( es''4) d''4.( c''8) bes'4.( a'8) g'2

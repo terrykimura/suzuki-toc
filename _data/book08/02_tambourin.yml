@@ -1,0 +1,7 @@
+book: 8
+num: 2
+piecename: タンブラン
+composer: グレトリー
+piecename-en: Tambourin
+composer-en: A. E. Grétry
+sheetmusic: \key a \minor \tempo Allegretto \time 2/4 a'8\staccato r16 c''32( b' a'8\staccato c''\staccato) b'4\staccato e''\accent\tenuto d''16( c'' b' c'') a'8\staccato( e''\staccato) d''16( c'' b' a') b'4\tenuto
